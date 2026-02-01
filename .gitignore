@@ -1,0 +1,14 @@
+# Log files
+nohup.out
+cloudflared.log
+cloudflared_debug.log
+
+# Downloaded binaries
+cloudflared-linux-amd64.deb
+
+# Virtual environments
+venv-openclaw/
+
+# Cache and dependency directories
+.cache/
+.npm/
